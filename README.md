@@ -262,7 +262,7 @@
 | **@mtpro_xyz_bot** | от 240 ₽/мес | Нет | [Запустить](https://t.me/mtpro_xyz_bot) |
 | **@MTProxybot** | от 170 ₽/мес | 🎁 5 дней бесплатно | [Запустить](https://t.me/MTProxybot) |
 | **@MTProxyME_bot** | от 120 ₽/мес | 🎁 24 часа тест | [Запустить](https://t.me/MTProxyME_bot) |
-| **@myartvpn_bot** | от 120 ₽/мес | 🎁 24 часа тест | [Запустить](https://t.me/myartvpn_bot) |
+| **@myartvpn_bot** | от 100 ₽/мес | 🎁 7 дней бесплатно | [Запустить](https://t.me/myartvpn_bot?start=src_cat_gh_rel1) |
 | **@myMTProxy_bot** | от 99 ₽/мес | 🎁 3 дня бесплатно | [Запустить](https://t.me/myMTProxy_bot) |
 | **@nablagovpn_bot** | от 170 ₽/мес | 🎁 5 дней бесплатно | [Запустить](https://t.me/nablagovpn_bot) |
 | **@NachosVPN_bot** | от 99 ₽/мес | 🎁 3 дня бесплатно | [Запустить](https://t.me/NachosVPN_bot) |
