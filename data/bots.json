@@ -1,5 +1,19 @@
 [
   {
+    "name": "@mamba_vpn_bot",
+    "description": "Mamba VPN: 140+ серверов в 20+ странах, до 10 устройств на одной подписке, без ограничений скорости. Подключение через Happ на iPhone, Android, Windows, macOS, Linux и Android TV.",
+    "price_text": "от 108 ₽/мес",
+    "trial_text": "3 дня за 10 ₽",
+    "protocols": "VLESS Reality, XHTTP, gRPC",
+    "has_free_trial": 0,
+    "is_fast_youtube": 0,
+    "is_editors_choice": 0,
+    "ref_link": "https://t.me/mamba_vpn_bot?start=github_cat",
+    "upvotes": 0,
+    "downvotes": 0,
+    "admin_boost": 0
+  },
+  {
     "name": "⚡️ HitVPN (@hitvpnbot)",
     "description": "Самый популярный VPN-бот в РФ. Стабильный протокол VLESS Reality, мгновенная настройка в Happ/v2rayNG и гигабитная скорость для YouTube 4K.",
     "price_text": "от 120 ₽/мес",
