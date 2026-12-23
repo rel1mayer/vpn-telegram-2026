@@ -1750,6 +1750,20 @@
     "admin_boost": 1
   },
   {
+    "name": "@fresedvpn_bot",
+    "description": "84 страны и 147 серверов в одной подписке, 3 российских входа, РФ-сайты напрямую и встроенный фильтр рекламы. Работает в Happ и INCY.",
+    "price_text": "от 99 ₽/мес",
+    "trial_text": "🎁 3 дня бесплатно",
+    "protocols": "VLESS Reality, XHTTP, gRPC, WS",
+    "has_free_trial": 1,
+    "is_fast_youtube": 1,
+    "is_editors_choice": 0,
+    "ref_link": "https://t.me/fresedvpn_bot",
+    "upvotes": 0,
+    "downvotes": 0,
+    "admin_boost": 0
+  },
+  {
     "name": "@friendlyvpnbot",
     "description": "Высокая скорость соединения и автоматический выбор наименее загруженного европейского сервера.",
     "price_text": "от 150 ₽/мес",
