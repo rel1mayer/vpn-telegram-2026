@@ -4366,5 +4366,19 @@
     "upvotes": 0,
     "downvotes": 0,
     "admin_boost": 3
+  },
+  {
+    "name": "SkyrimVPN (@SkyrimVPN_bot)",
+    "description": "50+ серверов в 20+ странах, в подписке 3 устройства и трафик без ограничений. Есть отдельные серверы для мобильного интернета с белыми списками и для игр.",
+    "price_text": "от 250 ₽/мес",
+    "trial_text": "🎁 3 дня бесплатно",
+    "protocols": "VLESS Reality, Hysteria2",
+    "has_free_trial": 1,
+    "is_fast_youtube": 0,
+    "is_editors_choice": 0,
+    "ref_link": "https://t.me/SkyrimVPN_bot?start=vpnhab",
+    "upvotes": 0,
+    "downvotes": 0,
+    "admin_boost": 0
   }
 ]
