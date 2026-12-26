@@ -4366,5 +4366,19 @@
     "upvotes": 0,
     "downvotes": 0,
     "admin_boost": 3
+  },
+  {
+    "name": "AirlinesVPN (@AirlinesVPNbot)",
+    "description": "VLESS Reality, Hysteria2 и 13 LTE-профилей XHTTP. Свои приложения Windows/macOS 2.1.20 и Android 1.0.9, на iOS — Karing в РФ App Store, Happ и INCY. Оплата СБП, Telegram Stars и USDT, до 5 устройств.",
+    "price_text": "от 183 ₽/мес",
+    "trial_text": "3 дня бесплатно без карты",
+    "protocols": "VLESS Reality, Hysteria2, XHTTP",
+    "has_free_trial": 1,
+    "is_fast_youtube": 1,
+    "is_editors_choice": 0,
+    "ref_link": "https://t.me/AirlinesVPNbot",
+    "upvotes": 0,
+    "downvotes": 0,
+    "admin_boost": 0
   }
 ]
