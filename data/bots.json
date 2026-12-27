@@ -4102,6 +4102,20 @@
     "admin_boost": 1
   },
   {
+    "name": "Saul VPN (@vpnsaul_bot)",
+    "description": "До 5 устройств на одной подписке, безлимитный трафик. Оплата через СБП.",
+    "price_text": "149 ₽/мес",
+    "trial_text": "🎁 3 дня бесплатно",
+    "protocols": "VLESS Reality",
+    "has_free_trial": 1,
+    "is_fast_youtube": 0,
+    "is_editors_choice": 0,
+    "ref_link": "https://t.me/vpnsaul_bot",
+    "upvotes": 0,
+    "downvotes": 0,
+    "admin_boost": 0
+  },
+  {
     "name": "@vpnsave",
     "description": "Безопасный доступ в интернет с шифрованием трафика по стандарту WireGuard и Shadowsocks 2022.",
     "price_text": "от 240 ₽/мес",
